@@ -1,0 +1,16 @@
+[
+    [
+    {
+        "device_id": "device123",
+        "key": "key12345",
+        "expirydate": "2026-02-26 17:00:00",
+        "Allowoffline": true
+    },
+    {
+        "device_id": "device123",
+        "key": "key12345",
+        "expirydate": "2026-02-26 17:00:00",
+        "Allowoffline": true
+    }
+    ]
+  
